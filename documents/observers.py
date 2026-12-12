@@ -2,6 +2,7 @@
 Observers: each one reacts to events published on the EventBus (see events.py).
 They depend on repositories, never on the ORM directly.
 """
+
 from . import events
 from .models import Activity
 from .repositories import ActivityRepository, DjangoActivityRepository, DjangoJobRepository, JobRepository
