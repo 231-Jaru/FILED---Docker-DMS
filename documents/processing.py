@@ -10,6 +10,7 @@ For each queued job the worker opens the stored file and:
 
 The web container never does this work, so uploads return immediately.
 """
+
 import hashlib
 import io
 import logging
